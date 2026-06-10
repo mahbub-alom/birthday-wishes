@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Adventure Bucket List</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&family=Pacifico&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background-color: #0d1117;
+            color: #c9d1d9;
+            font-family: 'Poppins', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 50px 20px;
+        }
+        .container {
+            max-width: 700px;
+            width: 100%;
+            background: #161b22;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            border: 1px solid #30363d;
+        }
+        h1 {
+            font-family: 'Pacifico', cursive;
+            color: #58a6ff;
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+        p.subtitle {
+            text-align: center;
+            color: #8b949e;
+            margin-bottom: 40px;
+            font-weight: 300;
+        }
+        .bucket-list {
+            list-style: none;
+        }
+        .item {
+            background: #21262d;
+            margin-bottom: 15px;
+            padding: 20px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            transition: all 0.3s ease;
+            border: 1px solid transparent;
+            cursor: pointer;
+        }
+        .item:hover {
+            border-color: #58a6ff;
+            transform: scale(1.02);
+            background: #30363d;
+        }
+        .checkbox {
+            width: 25px;
+            height: 25px;
+            border: 2px solid #58a6ff;
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+        .item.checked .checkbox {
+            background-color: #58a6ff;
+        }
+        .item.checked .checkbox::after {
+            content: '✓';
+            color: white;
+            font-size: 16px;
+        }
+        .item.checked span {
+            text-decoration: line-through;
+            color: #8b949e;
+        }
+        .content {
+            font-size: 1.1rem;
+        }
+        .btn-home {
+            margin-top: 40px;
+            padding: 12px 30px;
+            background: #238636;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+        .btn-home:hover { background: #2ea043; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Our Bucket List</h1>
+        <p class="subtitle">Things we MUST do this year!</p>
+        
+        <ul class="bucket-list">
+            <li class="item" onclick="this.classList.toggle('checked')">
+                <div class="checkbox"></div>
+                <span class="content">Midnight ice cream run 🍦</span>
+            </li>
+            <li class="item" onclick="this.classList.toggle('checked')">
+                <div class="checkbox"></div>
+                <span class="content">Go on a random road trip 🚗</span>
+            </li>
+            <li class="item" onclick="this.classList.toggle('checked')">
+                <div class="checkbox"></div>
+                <span class="content">Watch a horror movie marathon 🍿</span>
+            </li>
+            <li class="item" onclick="this.classList.toggle('checked')">
+                <div class="checkbox"></div>
+                <span class="content">Take 100 goofy selfies 📸</span>
+            </li>
+            <li class="item" onclick="this.classList.toggle('checked')">
+                <div class="checkbox"></div>
+                <span class="content">Try that expensive restaurant 🥂</span>
+            </li>
+            <li class="item" onclick="this.classList.toggle('checked')">
+                <div class="checkbox"></div>
+                <span class="content">Go to a music festival 🎸</span>
+            </li>
+        </ul>
+        
+        <div style="text-align: center;">
+            <a href="index.html" class="btn-home">Back to Start</a>
+        </div>
+    </div>
+    
+    <script>
+        // Simple click interaction is handled by inline onclick
+    </script>
+</body>
+</html>
